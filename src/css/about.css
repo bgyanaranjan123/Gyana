@@ -1,0 +1,302 @@
+/* ===== Shared Page Styles ===== */
+.about-page {
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+    background: linear-gradient(90deg, #1e0c40, #002f4b);
+}
+
+/* ===== About Section ===== */
+.about-section {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(90deg, #1e0c40, #002f4b);
+}
+
+.about-title {
+  font-size: 2.5rem;
+  font-weight: 600;
+  background: linear-gradient(90deg, #06b6d4, #a855f7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 15px;
+}
+
+.about-title span {
+  background: linear-gradient(90deg, #06b6d4, #a855f7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.about-text {
+  font-size: 1rem;
+  color: #a0aec0;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* ===== Story Section ===== */
+.story-section {
+  background: linear-gradient(90deg, #06010f, #010c13);
+  padding: 80px 20px;
+}
+
+.story-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 40px;
+}
+
+.story-left {
+  flex: 1 1 55%;
+}
+
+.story-badge {
+  display: inline-block;
+  background: linear-gradient(90deg, #06b6d4, #a855f7);
+  color: #fff;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.story-title {
+  font-size: 2.5rem;
+  font-weight: 600;
+  margin: 20px 0;
+}
+
+.story-left p {
+  color: #cbd5e1;
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+.story-right {
+  flex: 1 1 40%;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.stat-card {
+  text-align: center;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.stat-icon {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  background: linear-gradient(90deg, #06b6d4, #a855f7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.stat-card h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #fff;
+}
+
+.stat-card p {
+  font-size: 0.9rem;
+  color: #cbd5e1;
+}
+/* ===== Values Section ===== */
+.values-section {
+  text-align: center;
+  padding: 80px 20px;
+  /* background: linear-gradient(90deg, #1e0c40, #002f4b); */
+}
+
+.values-title {
+  font-size: 2.2rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.values-subtitle {
+  color: #cbd5e1;
+  font-size: 1rem;
+  margin-bottom: 40px;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.value-card {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 30px 20px;
+  border-radius: 12px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.value-card:hover {
+  transform: translateY(-8px);
+}
+
+.value-icon {
+
+  font-size: 2rem;
+  margin-bottom: 15px;
+  background: linear-gradient(90deg, #06b6d4, #a855f7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  
+}
+
+.value-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.value-card p {
+  font-size: 0.95rem;
+  color: #cbd5e1;
+  line-height: 1.6;
+}
+.team-section {
+  text-align: center;
+  padding: 4rem 1rem;
+  /* background: linear-gradient(to bottom, #0a0a1a, #101022); */
+  color: white;
+}
+
+.team-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.team-subtitle {
+  color: #9ca3af;
+  font-size: 1rem;
+  margin-bottom: 3rem;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.team-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  padding: 1rem;
+  text-align: center;
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+.team-card:hover .team-name{
+  color: #00d8ff;
+}
+
+.team-image {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #00d8ff;
+  margin-bottom: 1rem;
+}
+.team-card:hover .team-image{
+  border:3px solid #a855f7;
+}
+
+.team-name {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.team-role {
+  font-size: 1rem;
+  color: #a855f7;
+  margin-bottom: 1rem;
+}
+
+.team-description {
+  font-size: 0.95rem;
+  color: #d1d5db;
+  margin-bottom: 1rem;
+  line-height: 1.5;
+}
+
+.team-specialties-title {
+  color: #00d8ff;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.specialties-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.specialty-badge {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  color: #e5e7eb;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.mission-section {
+  background: linear-gradient(to right, #1e1e2f, #1a1a2a);
+  color: white;
+  text-align: center;
+  padding: 3rem 2rem;
+  border-radius: 12px;
+  max-width: 800px;
+  margin :30px auto;
+}
+
+.mission-title {
+  font-size: 2rem;
+  color: #00c6ff; /* gradient-like color start */
+  background: linear-gradient(to right, #00c6ff, #7f00ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 1.5rem;
+}
+
+.mission-text {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+}
+
+.mission-author {
+  color: #a678f2;
+  font-style: italic;
+}
+
+
